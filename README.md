@@ -20,16 +20,8 @@
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
 
-## 📌 Selected public projects
-| Project | Description |
-|---|---|
-| [bone-fracture-detection](https://github.com/ahmedsherif022/bone-fracture-detection) | Custom CNN in PyTorch classifying X-rays as fractured / not fractured (~94% test accuracy) |
-| [iti_final_project](https://github.com/ahmedsherif022/iti_final_project) | HR analytics: predicting data-scientist job change, model comparison and candidate ranking |
-| [DecodeLabs_Internship1](https://github.com/ahmedsherif022/DecodeLabs_Internship1) | Student career advisor (internship project) |
 
-## 📈 GitHub stats
-![Ahmed's GitHub stats](https://github-readme-stats.vercel.app/api?username=ahmedsherif022&show_icons=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedsherif022&layout=compact&hide_border=true)
+
 
 ## 📫 Let's connect
 Reach me on [LinkedIn](https://www.linkedin.com/in/ahmed-sherif-439aa0316).
