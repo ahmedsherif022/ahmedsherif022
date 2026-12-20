@@ -1,6 +1,6 @@
 # Hi, I'm Ahmed Sherif 👋
 
-**AI Engineering student at Galala University** — building practical machine-learning, computer-vision and LLM-based systems.
+**AI Engineering student at Galala University** — building practical machine-learning, deep learning , computer-vision and LLM-based systems.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ahmedsherif022.github.io-F46D3B?logo=googlechrome&logoColor=white)](https://ahmedsherif022.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Sherif-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-sherif-439aa0316)
